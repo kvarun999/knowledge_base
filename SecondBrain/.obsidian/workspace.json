@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "0f6cdc8380595134",
+    "type": "split",
+    "children": [
+      {
+        "id": "31c14a1a380802c5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fe9950057803d840",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "06-Mistakes/VAE_KL_Explosion.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "VAE_KL_Explosion"
+            }
+          },
+          {
+            "id": "2d74dd5b39cb3cc5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "06-Mistakes/FastAPI_CORS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "FastAPI_CORS"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9ae1f4d53a322647",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee24b21a068b7ff7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9f77c0df41875726",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "78c3e9583d811455",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ed19fe70b86466e5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "574d7fd7c0bce869",
+    "type": "split",
+    "children": [
+      {
+        "id": "c38f7d54b8bab8e8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "96908ef5f7ac1c14",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "06-Mistakes/VAE_KL_Explosion.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for VAE_KL_Explosion"
+            }
+          },
+          {
+            "id": "daf499020548f323",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "06-Mistakes/VAE_KL_Explosion.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from VAE_KL_Explosion"
+            }
+          },
+          {
+            "id": "72d487f4b308961d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "79b59c53710dddc9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "238780a6c4df0ec6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "06-Mistakes/VAE_KL_Explosion.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of VAE_KL_Explosion"
+            }
+          },
+          {
+            "id": "358e10b993304142",
+            "type": "leaf",
+            "state": {
+              "type": "smart-env-status-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "smart-env-status-view"
+            }
+          },
+          {
+            "id": "316b707d6501efbb",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-view",
+              "state": {},
+              "icon": "smart-connections",
+              "title": "Connections"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "horizontal",
+    "width": 1481.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Toggle Footer Connections": false,
+      "smart-connections:Smart Connections: Open random connection": false,
+      "smart-connections:Smart Lookup: Open lookup view": false
+    }
+  },
+  "active": "316b707d6501efbb",
+  "lastOpenFiles": [
+    "deliverables/ai_reflection.md",
+    "deliverables/ai_interaction_log.md",
+    "Dashboard.md",
+    "01-Learning/FastAPI_DI.md",
+    "06-Mistakes/VAE_KL_Explosion.md",
+    "Time_Complexity.md",
+    "04-Content/Karpathy_LLM_OS.md",
+    "02-Career-Interview/Target_Companies.md",
+    "02-Career-Interview/STAR_Method.md",
+    "02-Career-Interview/System_Design.md",
+    "02-Career-Interview/Resume_Metrics.md",
+    "01-Learning/Go_vs_Cpp.md",
+    "01-Learning/Binary_Search.md"
+  ]
+}
