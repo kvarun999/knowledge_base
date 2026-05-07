@@ -1,0 +1,20 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama-pkm
+    # Uses the variable from .env, defaults to 11434 if not found
+    ports:
+      - "${OLLAMA_PORT:-11434}:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    # Uses variables for the models, falling back to the assignment defaults
+    entrypoint: >
+      sh -c "ollama serve & sleep 5 && ollama pull ${LLM_MODEL:-llama3.2} && ollama pull ${EMBEDDING_MODEL:-nomic-embed-text} && wait"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:11434/api/tags"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  ollama_data:
